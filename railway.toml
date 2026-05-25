@@ -1,0 +1,14 @@
+# Railway service config — Docker build, single web service.
+# Attach a volume at /data after first deploy: Railway dashboard →
+# Service → Volumes → New volume, Mount path = /data.
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "/usr/local/bin/docker-entrypoint.sh"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5

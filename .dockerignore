@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+.venv
+**/.venv
+.next
+**/.next
+.git
+.logs
+inputs
+outputs
+workspaces
+*.log
+.DS_Store
